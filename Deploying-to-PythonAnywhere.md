@@ -1,10 +1,10 @@
-# Deploying Web Application to Python Anywhere (PA)<br/>
+# Deploying Web Application to Python Anywhere<br/>
 
-Requirements:<br/>
+## Requirements:<br/>
 Python programs – consists of .PY files and other auxiliary or template files. Programs should be tested and running in your desktop<br/> 
 GIT Hub account – required to deploy application to PA https://github.com<br/>
 Python Anywhere account – web hosting server  https://www.pythonanywhere.com<br/>
-Procedure:<br/>
+## Procedure:<br/>
 1.	Clone or copy all your working Python programs in your GITHub repository.<br/>
 2.	Login to Python Anywhere.<br/>
 3.	From PA environment, click ‘$ Bash’ button from New Console section.<br/>
