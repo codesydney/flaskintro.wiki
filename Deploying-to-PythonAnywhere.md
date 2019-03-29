@@ -24,14 +24,12 @@ Python Anywhere account – web hosting server  https://www.pythonanywhere.com<b
                   /home/MyUsername/flaskintro/app.py<br/>
 Note: Your web application is now published live.<br/>
 13.	Check the WSGI configuration file, be sure that these statements exist. <br/>
+Example below
 
-import sys<br/>
-
-project_home = '/home/myUsername/flaskintro'<br/>
-if project_home not in sys.path:<br/>
-    sys.path = [project_home] + sys.path<br/>
-
-from app import app as application<br/>
+path = '/home/myUsername/flaskintro'
+if path not in sys.path:
+    sys.path.append(path)
+from app import app as application  
 
 14.	Your website is now live, go to your browser to check.<br/>
 http://myUsername.pythonanywhere.com<br/>
