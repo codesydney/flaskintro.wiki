@@ -11,7 +11,7 @@ Python Anywhere account – web hosting server  https://www.pythonanywhere.com<b
 3.	From PA environment, click ‘$ Bash’ button from New Console section.<br/>
 4.	Just to check your current working directory, enter pwd in the command line (optional).<br/>
 5.	Enter this statement in command line, to make Virtual Environment.<br/>
-                   mkvirtualenv --python=/usr/bin/python3.4 env<br/>
+                   mkvirtualenv --python=/usr/bin/python3.7 env37<br/>
 6.	Enter this statement in command line, to install Flask<br/>
                    pip install flask<br/>
 7.	Copy or clone your Project GIT hub directory using this command
