@@ -19,7 +19,7 @@ Python Anywhere account – web hosting server  https://www.pythonanywhere.com<b
 8.	Go to PA dashboard, then click ‘Web’ from the main menu.<br/>
 9.	Click ‘Add a New Web App’ button, ignore the upgrade option, click ‘Next’.<br/>
 10.	Select ‘Manual Configuration'. <br/>
-11.	Select ‘Python 3.4’ <br/>
+11.	Select ‘Python 3.7’ <br/>
 12.	Enter this directory location and the main controller file, then click ‘Next’ <br/>
                   /home/MyUsername/flaskintro/app.py<br/>
 Note: Your web application is now published live.<br/>
